@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "3lvERkgJ2VQ=",
+  "success": true,
+  "projectFilePath": "/home/berlyn/Música/tarea 4-1/tarea 4-1.csproj",
+  "expectedPackageFiles": [
+    "/home/berlyn/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.9/microsoft.aspnetcore.app.ref.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
